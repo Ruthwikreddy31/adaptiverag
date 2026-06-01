@@ -1,0 +1,33 @@
+Document Title: Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is a branch of computer science that focuses on building systems capable of performing tasks that normally require human intelligence. These tasks include speech recognition, decision-making, language translation, and image recognition.
+
+Machine Learning (ML) is a subset of AI that enables computers to learn from data without being explicitly programmed. ML models improve their performance as they are exposed to more data.
+
+There are three main types of machine learning:
+
+1. Supervised Learning
+Supervised learning uses labeled datasets to train algorithms. Examples include email spam detection and house price prediction.
+
+2. Unsupervised Learning
+Unsupervised learning works with unlabeled data to identify hidden patterns. Clustering and customer segmentation are common examples.
+
+3. Reinforcement Learning
+Reinforcement learning trains agents through rewards and penalties. It is commonly used in robotics and gaming applications.
+
+Deep Learning is a specialized branch of machine learning based on artificial neural networks. It is widely used in image classification, natural language processing, and speech recognition.
+
+Applications of AI include:
+- Virtual assistants
+- Recommendation systems
+- Self-driving cars
+- Medical diagnosis
+- Fraud detection
+
+Challenges in AI include:
+- Data privacy concerns
+- Bias in algorithms
+- High computational costs
+- Lack of explainability
+
+Ethical AI development focuses on fairness, accountability, transparency, and privacy protection.

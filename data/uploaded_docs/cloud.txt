@@ -1,0 +1,55 @@
+Document Title: Fundamentals of Cloud Computing
+
+Cloud computing is the delivery of computing services such as servers, storage, databases, networking, and software over the internet.
+
+The three major cloud service models are:
+
+1. Infrastructure as a Service (IaaS)
+IaaS provides virtualized computing resources over the internet. Users manage operating systems and applications while the cloud provider manages hardware infrastructure.
+
+Examples:
+- Amazon EC2
+- Google Compute Engine
+- Microsoft Azure Virtual Machines
+
+2. Platform as a Service (PaaS)
+PaaS provides a platform that allows developers to build, test, and deploy applications without managing infrastructure.
+
+Examples:
+- Google App Engine
+- Heroku
+- Render
+
+3. Software as a Service (SaaS)
+SaaS delivers software applications through a web browser.
+
+Examples:
+- Gmail
+- Google Docs
+- Microsoft 365
+
+Advantages of cloud computing:
+- Scalability
+- Cost efficiency
+- High availability
+- Faster deployment
+- Remote accessibility
+
+Disadvantages:
+- Security risks
+- Internet dependency
+- Vendor lock-in
+- Limited control over infrastructure
+
+Deployment models of cloud computing:
+- Public Cloud
+- Private Cloud
+- Hybrid Cloud
+
+Cloud security practices include:
+- Encryption
+- Multi-factor authentication
+- Regular backups
+- Access control
+
+Cloud computing is widely used in modern web applications, AI systems, data analytics, and enterprise software solutions.

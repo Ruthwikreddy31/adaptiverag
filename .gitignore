@@ -1,0 +1,18 @@
+# Environment variables (contains private API keys)
+.env
+
+# Local vector database files
+vectordb/
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit local configurations
+.streamlit/
+
+# OS generated files
+.DS_Store
+Thumbs.db
